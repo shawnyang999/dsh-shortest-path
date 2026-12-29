@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Shortest path",
+    "description": "Adds a left-sidebar entry with the shortest-path delivery execution rules and the strict four-line output format.",
+    "detail": "docs/DETAIL.md"
+  }
+}

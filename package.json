@@ -1,0 +1,47 @@
+﻿{
+    "name":  "dsh-shortest-path",
+    "version":  "1.0.0",
+    "type":  "module",
+    "description":  "Shortest-path delivery: a sidebar panel with the execution rules and output format.",
+    "exports":  {
+                    ".":  "./index.js",
+                    "./client":  "./client.js",
+                    "./locale/*.json":  "./locale/*.json",
+                    "./icon":  "./icon.svg",
+                    "./package.json":  "./package.json"
+                },
+    "files":  [
+                  "index.js",
+                  "client.js",
+                  "cordis.patch.yml",
+                  "locale/*.json",
+                  "docs",
+                  "icon.svg"
+              ],
+    "dsh":  {
+                "bundle":  {
+                               "patch":  "./cordis.patch.yml"
+                           },
+                "client":  {
+                               "platform":  "web",
+                               "immediately":  true,
+                               "inject":  [
+                                              "@deepseek-ai/dsh-client-ui-sidebar"
+                                          ]
+                           }
+            },
+    "license":  "MIT",
+    "keywords":  [
+                     "dsh",
+                     "dsh-plugin",
+                     "deepseek-harness",
+                     "shortest-path"
+                 ],
+    "engines":  {
+                    "dsh":  ">=0.2.1"
+                },
+    "repository":  {
+                       "type":  "git",
+                       "url": "git+https://github.com/shawnyang999/dsh-shortest-path.git"
+                   }
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: shortest-path
+      name: '@local/shortest-path'
